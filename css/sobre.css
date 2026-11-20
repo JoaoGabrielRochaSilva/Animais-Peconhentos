@@ -23,7 +23,7 @@ header {
 
 }
 
-.material-symbols-outlined>p {
+#pag > a > i {
     color: #95D5B2;
     margin-left: 25px;
     margin-top: 10px;
@@ -32,7 +32,7 @@ header {
     transition: 0.3s;
 }
 
-.material-symbols-outlined>p:hover {
+#pag > a > i:hover {
     cursor: pointer;
     transform: scale(1.05);
 }
