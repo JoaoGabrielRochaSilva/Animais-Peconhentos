@@ -23,7 +23,7 @@ header {
 
 }
 
-.material-symbols-outlined>p {
+#pag > span > i {
     color: #95D5B2;
     margin-left: 25px;
     margin-top: 10px;
@@ -32,7 +32,7 @@ header {
     transition: 0.3s;
 }
 
-.material-symbols-outlined>p:hover {
+#pag > span > i:hover {
     cursor: pointer;
     transform: scale(1.05);
 }
@@ -140,8 +140,6 @@ div#barra-busca> input[type="text"] {
 
     border-radius: 20px 0px 0px 20px;
     border: 3px solid green;
-    border-right: none;
-    margin-right: -0.5%;
     background-color: rgba(0, 0, 0, 0.455);
     color: rgb(255, 255, 255);
     outline: none;
@@ -152,28 +150,29 @@ div#barra-busca> input[type="text"] {
 
 div#barra-busca> input[type="text"]:focus {
     border: 3px solid rgb(0, 108, 0);
-    border-right: none;
     background-color: rgba(0, 0, 0, 0.294);  
 }
 
 div#barra-busca > a {
     width: 30%;
-    height: 100%;
-    max-height: 40px;
+    height: 42px;
     vertical-align: middle;
     text-align: center;
 }
 
-div#barra-busca > a > img {
+div#barra-busca > a > i {
     height: 100%;
-    max-height: 40px;
+    width: fit-content;
+    font-size: 1em;
+    padding: 10px;
+    color: white;
     background-color: green;
     border-radius: 0px 20px 20px 0px;
     box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.475);
     transition: 0.3s;
 }
 
-div#barra-busca > a > img:hover {
+div#barra-busca > a > i:hover {
     cursor: pointer;
 }
 

@@ -161,7 +161,7 @@ function aparecer(botao) {
                 }
             }
 
-            setTimeout(() => {divs[i].style.display = "flex";}, 500);
+            setTimeout(() => {divs[i].style.display = "flex";}, 300);
             divs[i].classList.remove("hidden");
             divs[i].classList.add("show");
                
@@ -170,7 +170,7 @@ function aparecer(botao) {
             divs[i].classList.remove("show");
             divs[i].classList.add("hidden");
 
-            setTimeout(() => {divs[i].style.display = "none";}, 500);
+            setTimeout(() => {divs[i].style.display = "none";}, 300);
         }
     }
 }
@@ -180,7 +180,7 @@ function inicio() {
     for (let i=0; i < divs.length; i++) {
         if (divs[i].id == "inicio") {
             document.getElementById("res-busca").innerHTML = " ";
-            setTimeout(() => {divs[i].style.display = "flex";}, 500);
+            setTimeout(() => {divs[i].style.display = "flex";}, 300);
             divs[i].classList.remove("hidden");
             divs[i].classList.add("show");
         }    
@@ -188,7 +188,7 @@ function inicio() {
             divs[i].classList.remove("show");
             divs[i].classList.add("hidden");
 
-            setTimeout(() => {divs[i].style.display = "none";}, 500);
+            setTimeout(() => {divs[i].style.display = "none";}, 300);
         }      
     }
 }
